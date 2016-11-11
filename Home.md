@@ -21,7 +21,10 @@ exemple de code source
 		echo $nb, ' ';
 	}
 
+<!--
 [solution](solution)
+[solution](solution)
+-->
 
 
 
